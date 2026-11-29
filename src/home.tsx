@@ -6,13 +6,13 @@ const tools = [
   {
     name: 'MinuteDesk',
     description: 'Meeting minutes, Markdown, participants, tickets, and presenter mode.',
-    href: '/mom-helper/',
+    href: './mom-helper/',
     accent: '#2563eb',
   },
   {
     name: 'Schedule Manager',
     description: 'WBS planning, dependencies, working calendars, leave, and Gantt charts.',
-    href: '/schedule-helper/',
+    href: './schedule-helper/',
     accent: '#7c3aed',
   },
 ];

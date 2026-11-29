@@ -4,19 +4,20 @@ import path from 'path';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+  base: '/project-tools/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
-      '@mom-helper': path.resolve(__dirname, 'mom-helper'),
-      '@schedule-helper': path.resolve(__dirname, 'schedule-helper'),
+      '@mom-helper': import.meta.dirname + '/mom-helper',
+      '@schedule-helper': import.meta.dirname + '/schedule-helper',
     },
   },
   build: {
     rollupOptions: {
       input: {
-        home: path.resolve(__dirname, 'index.html'),
-        'mom-helper': path.resolve(__dirname, 'mom-helper/index.html'),
-        'schedule-helper': path.resolve(__dirname, 'schedule-helper/index.html'),
+        home: path.resolve(import.meta.dirname, 'index.html'),
+        'mom-helper': path.resolve(import.meta.dirname, 'mom-helper/index.html'),
+        'schedule-helper': path.resolve(import.meta.dirname, 'schedule-helper/index.html'),
       },
     },
   },
