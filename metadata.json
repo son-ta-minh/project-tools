@@ -1,0 +1,8 @@
+{
+  "name": "Project Tools",
+  "description": "Shared workspace for modular project tools.",
+  "tools": [
+    "mom-helper",
+    "schedule-helper"
+  ]
+}

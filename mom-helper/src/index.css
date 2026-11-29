@@ -1,0 +1,225 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html,
+  body {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+/* Rendered Markdown Typography */
+.md-prose {
+  line-height: 1.65;
+  word-wrap: break-word;
+}
+.md-prose h1 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 0.75rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-wrap: balance;
+}
+.md-prose h2 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 1.35rem 0 0.55rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+.md-prose h3 {
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin: 1rem 0 0.4rem;
+}
+.md-prose h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0.85rem 0 0.3rem;
+  color: #475569;
+}
+.md-prose p {
+  margin: 0.5rem 0;
+}
+.md-prose ul {
+  margin: 0.4rem 0;
+  padding-left: 1.35rem;
+  list-style-type: disc;
+}
+.md-prose ul ul {
+  list-style-type: circle;
+  margin: 0.2rem 0;
+}
+.md-prose ul ul ul {
+  list-style-type: square;
+}
+.md-prose ul ul ul ul {
+  list-style-type: disc;
+}
+.md-prose ol {
+  margin: 0.4rem 0;
+  padding-left: 1.35rem;
+  list-style-type: decimal;
+}
+.md-prose li {
+  margin: 0.25rem 0;
+}
+.md-prose li.task-item {
+  list-style-type: none;
+  margin-left: -1.15rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+}
+.md-prose code {
+  background: #f1f5f9;
+  color: #0f172a;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+.md-prose pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  margin: 0.75rem 0;
+}
+.md-prose pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+.md-prose blockquote {
+  margin: 0.75rem 0;
+  padding: 0.65rem 0.95rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  color: #475569;
+}
+.md-prose hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 1rem 0;
+}
+.md-prose table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.75rem 0;
+  font-size: 0.84rem;
+  font-variant-numeric: tabular-nums;
+}
+.md-prose th,
+.md-prose td {
+  border: 1px solid #e2e8f0;
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+  vertical-align: top;
+}
+.md-prose th {
+  background: #f8fafc;
+  font-weight: 600;
+}
+.md-prose a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Dark theme overrides for Presenter View */
+.dark .md-prose h1 {
+  border-color: #334155;
+}
+.dark .md-prose h2 {
+  border-color: #1e293b;
+}
+.dark .md-prose h4 {
+  color: #94a3b8;
+}
+.dark .md-prose code {
+  background: #1e293b;
+  color: #93c5fd;
+}
+.dark .md-prose blockquote {
+  background: #1e293b;
+  border-color: #334155;
+  color: #cbd5e1;
+}
+.dark .md-prose hr {
+  border-color: #334155;
+}
+.dark .md-prose th,
+.dark .md-prose td {
+  border-color: #334155;
+}
+.dark .md-prose th {
+  background: #1e293b;
+}
+.dark .md-prose a {
+  color: #60a5fa;
+}
+
+/* Semantic inline tags rendered inside Markdown */
+.md-tag {
+  display: inline-block;
+  font-weight: 600;
+  font-size: 0.78em;
+  padding: 0.05rem 0.35rem;
+  border-radius: 4px;
+  vertical-align: baseline;
+}
+.md-tag-action {
+  background: #fef3c7;
+  color: #92400e;
+}
+.md-tag-decision {
+  background: #dcfce7;
+  color: #166534;
+}
+.md-tag-question {
+  background: #f3e8ff;
+  color: #6b21a8;
+}
+.md-tag-jira {
+  background: #dbeafe;
+  color: #1e40af;
+  font-family: "JetBrains Mono", monospace;
+}
+.md-tag-assignee {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+.dark .md-tag-action {
+  background: #451a03;
+  color: #fcd34d;
+}
+.dark .md-tag-decision {
+  background: #052e16;
+  color: #86efac;
+}
+.dark .md-tag-question {
+  background: #3b0764;
+  color: #d8b4fe;
+}
+.dark .md-tag-jira {
+  background: #1e3a8a;
+  color: #bfdbfe;
+}
+.dark .md-tag-assignee {
+  background: #334155;
+  color: #f1f5f9;
+}
